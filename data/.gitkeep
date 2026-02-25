@@ -1,0 +1,8 @@
+# Data Directory
+
+Place your Parquet dataset files here:
+- train-*.parquet
+- validation-*.parquet
+- test-*.parquet
+
+See README.md for file naming conventions.

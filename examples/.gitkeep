@@ -1,0 +1,20 @@
+# OpenSakura Dataset Conversion Examples
+
+This directory contains example scripts for converting existing datasets
+to the OpenSakura schema format.
+
+## Planned Examples
+
+- `convert_from_alpaca.py` - Convert Alpaca-style instruction data
+- `convert_from_sharegpt.py` - Convert ShareGPT conversation format
+- `convert_from_renpy.py` - Extract and convert Ren'Py visual novel scripts
+- `convert_from_epub.py` - Extract parallel text from bilingual EPUBs
+
+## Adding Examples
+
+When adding a conversion script:
+
+1. Use `scripts/convert.py` as the base utility
+2. Document the source format in the script header
+3. Include a sample input/output in comments
+4. Handle edge cases (encoding, missing fields, etc.)
